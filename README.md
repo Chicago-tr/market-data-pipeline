@@ -2,7 +2,7 @@
 
 An SQL Server + Python project that loads cleaned market price data into a staging table, validates the data using T-SQL procedures, and includes a couple analytical views for calculating moving averages and daily returns.
 
-### Overview
+## Overview
 
 The workflow is:
 
